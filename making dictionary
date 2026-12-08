@@ -1,0 +1,9 @@
+dict1 = {}
+print(dict1)
+
+dict1["saad"] = 111
+dict1["ali"] = 222
+print(dict1.get("saad"))
+print(dict1.get("ali"))
+print(dict1.items())
+print(dict1.keys())
