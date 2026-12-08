@@ -1,0 +1,7 @@
+a = "this is the line."
+print(a.capitalize())
+print(a.upper())
+
+
+b = "HERE WE GO."
+print(b.lower())
