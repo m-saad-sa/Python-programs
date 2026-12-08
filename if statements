@@ -1,0 +1,8 @@
+a = 1
+
+if a >= 3:
+    print("it is greater")
+elif a == 2:
+    print("it is 2")
+else:
+    print("it is smaller")
