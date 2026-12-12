@@ -1,0 +1,8 @@
+def areacalculator(length, width):
+  area = length * width
+  return area
+
+length = int(input("Enter the length of the room"))
+width = int(input("Enter the width of the room"))
+area = areacalculator(length, width)
+print(area)
